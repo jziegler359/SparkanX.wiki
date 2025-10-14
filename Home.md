@@ -1,4 +1,3 @@
-Welcome to the SpartaX wiki!
+Java Script code
 
-Now we figure out java
 
